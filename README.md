@@ -33,7 +33,8 @@ same container when you have none of your own.
 4. [What it does](#4-what-it-does)
 5. [Getting started](#5-getting-started)
 6. [Web office](#6-web-office)
-7. [How AI is used here](#7-how-ai-is-used-here)
+7. [Help test it](#7-help-test-it)
+8. [How AI is used here](#8-how-ai-is-used-here)
 
 <br>
 
@@ -205,7 +206,25 @@ Seafile can open Word, Excel and PowerPoint files in the browser and saves your 
 
 <br>
 
-<p><a id="7-how-ai-is-used-here" href="#7-how-ai-is-used-here"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/7-how-ai-is-used-here-dark.svg"><img src=".github/assets/sections/7-how-ai-is-used-here.svg" alt="7. How AI is used here" width="100%"></picture></a></p>
+<p><a id="7-help-test-it" href="#7-help-test-it"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/7-help-test-it-dark.svg"><img src=".github/assets/sections/7-help-test-it.svg" alt="7. Help test it" width="100%"></picture></a></p>
+
+Seafile is still in development, so bugs can happen. Anyone is welcome to try it, and I'd be glad to hear what you find.
+
+The image to test is `junkerderprovinz/seafile:latest`, the newest release. If you want a fix before it is released, `edge` follows the tip of `main`.
+
+Seafile is not in Community Applications yet. On Unraid, put the template on the flash drive from the terminal:
+
+```bash
+wget -O /boot/config/plugins/dockerMan/templates-user/my-Seafile.xml https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/seafile/seafile.xml
+```
+
+Then open the Docker tab, click **Add Container**, pick Seafile from the user templates under **Template** and go on with step 2 of [Getting started](#5-getting-started). On other systems, use the buttons under [Download](#1-download). Start on a fresh appdata folder, or back up first.
+
+When something goes wrong, please [open a bug report](https://github.com/junkerderprovinz/seafile/issues/new?template=bug_report.yml) and add the container log of that start, with any password taken out. Ideas and missing features are welcome as a [feature request](https://github.com/junkerderprovinz/seafile/issues/new?template=feature_request.yml).
+
+<br>
+
+<p><a id="8-how-ai-is-used-here" href="#8-how-ai-is-used-here"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/8-how-ai-is-used-here-dark.svg"><img src=".github/assets/sections/8-how-ai-is-used-here.svg" alt="8. How AI is used here" width="100%"></picture></a></p>
 
 One knight builds this, and AI is one of the tools I work with, the same way I work with an editor or a compiler. It helps me write code and documentation and it checks my work, and that saves me a good many evenings. It does not make the decisions, though. I read and understand everything before it ships, and if something here breaks, that is on me and not on the tool.
 
