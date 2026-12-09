@@ -28,6 +28,8 @@ RUN apt-get update \
 # The base image carries PyJWT, certifi, pyasn1 and pip at versions with open advisories,
 # and Seahub ships its own PyJWT, certifi, dnspython and oauthlib in thirdpart,
 # so both places are replaced. --no-deps keeps pip away from everything else.
+# The apt upgrade above can reinstall Ubuntu's EXTERNALLY-MANAGED marker that the
+# base image removed, and pip then refuses the system site.
 # renovate: datasource=pypi depName=PyJWT
 ARG PYJWT_VERSION=2.15.1
 # renovate: datasource=pypi depName=certifi
@@ -41,6 +43,7 @@ ARG PIP_VERSION=26.3
 # renovate: datasource=pypi depName=oauthlib
 ARG OAUTHLIB_VERSION=4.0.1
 RUN thirdpart="/opt/seafile/seafile-server-${SEAFILE_VERSION}/seahub/thirdpart" \
+ && export PIP_BREAK_SYSTEM_PACKAGES=1 \
  && pip3 install --no-cache-dir --no-deps "pip==${PIP_VERSION}" "PyJWT==${PYJWT_VERSION}" "certifi==${CERTIFI_VERSION}" \
         "pyasn1==${PYASN1_VERSION}" \
  && rm -rf "$thirdpart"/jwt "$thirdpart"/pyjwt-*.dist-info "$thirdpart"/certifi "$thirdpart"/certifi-*.dist-info \
