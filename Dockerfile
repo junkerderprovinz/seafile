@@ -14,6 +14,14 @@ LABEL org.opencontainers.image.title="seafile (Unraid)" \
       org.opencontainers.image.licenses="AGPL-3.0-only" \
       org.opencontainers.image.vendor="junkerderprovinz"
 
+LABEL homepage.group="Cloud" \
+      homepage.name="Seafile" \
+      homepage.icon="https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/seafile/icon.png" \
+      homepage.description="File sync and share" \
+      glance.name="Seafile" \
+      glance.icon="https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/seafile/icon.png" \
+      glance.description="File sync and share"
+
 # Ubuntu tracks security fixes inside the 10.11 and 7.0 series, so the versions
 # are left to the archive. The upgrade takes the fixes published since upstream
 # built the base image. CI passes a new APT_REFRESH every week, otherwise the
