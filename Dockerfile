@@ -54,7 +54,7 @@ ARG OAUTHLIB_VERSION=4.0.1
 # renovate: datasource=pypi depName=pillow
 ARG PILLOW_VERSION=13.0.0
 # renovate: datasource=pypi depName=soupsieve
-ARG SOUPSIEVE_VERSION=4.1.1
+ARG SOUPSIEVE_VERSION=4.1.5
 RUN thirdpart="/opt/seafile/seafile-server-${SEAFILE_VERSION}/seahub/thirdpart" \
  && export PIP_BREAK_SYSTEM_PACKAGES=1 \
  && pip3 install --no-cache-dir --no-deps "pip==${PIP_VERSION}" "PyJWT==${PYJWT_VERSION}" "certifi==${CERTIFI_VERSION}" \
