@@ -15,6 +15,13 @@
       "labels": [
         "base-image"
       ]
+    },
+    {
+      "description": "Seahub 14 is built on Django 5.2, so the pin follows that series",
+      "matchPackageNames": [
+        "Django"
+      ],
+      "allowedVersions": "<6"
     }
   ]
 }
