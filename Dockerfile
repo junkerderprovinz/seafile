@@ -48,7 +48,7 @@ ARG DNSPYTHON_VERSION=2.9.2
 # renovate: datasource=pypi depName=pyasn1
 ARG PYASN1_VERSION=0.6.5
 # renovate: datasource=pypi depName=pip
-ARG PIP_VERSION=26.3
+ARG PIP_VERSION=26.3.1
 # renovate: datasource=pypi depName=oauthlib
 ARG OAUTHLIB_VERSION=4.0.1
 # renovate: datasource=pypi depName=pillow
