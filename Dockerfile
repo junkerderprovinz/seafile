@@ -33,12 +33,12 @@ RUN apt-get update \
  && apt-get install -y --no-install-recommends mariadb-server redis-server \
  && rm -rf /var/lib/apt/lists/* /var/lib/mysql/*
 
-# The base image carries PyJWT, certifi, pyasn1, Pillow and pip at versions with
-# open advisories, and Seahub ships its own PyJWT, certifi, dnspython, oauthlib and
-# soupsieve in thirdpart, so both places are replaced. --no-deps keeps pip away
-# from everything else. The apt upgrade above can reinstall Ubuntu's
-# EXTERNALLY-MANAGED marker that the base image removed, and pip then refuses the
-# system site.
+# The base image carries PyJWT, certifi, pyasn1, Pillow, pillow-heif, Django and pip
+# at versions with open advisories, and Seahub ships its own PyJWT, certifi,
+# dnspython, oauthlib, soupsieve and Django in thirdpart, so both places are
+# replaced. --no-deps keeps pip away from everything else. The apt upgrade above
+# can reinstall Ubuntu's EXTERNALLY-MANAGED marker that the base image removed,
+# and pip then refuses the system site.
 # renovate: datasource=pypi depName=PyJWT
 ARG PYJWT_VERSION=2.15.1
 # renovate: datasource=pypi depName=certifi
@@ -55,16 +55,22 @@ ARG OAUTHLIB_VERSION=4.0.1
 ARG PILLOW_VERSION=13.0.0
 # renovate: datasource=pypi depName=soupsieve
 ARG SOUPSIEVE_VERSION=4.1.5
+# renovate: datasource=pypi depName=Django
+ARG DJANGO_VERSION=5.2.20
+# renovate: datasource=pypi depName=pillow-heif
+ARG PILLOW_HEIF_VERSION=1.9.0
 RUN thirdpart="/opt/seafile/seafile-server-${SEAFILE_VERSION}/seahub/thirdpart" \
  && export PIP_BREAK_SYSTEM_PACKAGES=1 \
  && pip3 install --no-cache-dir --no-deps "pip==${PIP_VERSION}" "PyJWT==${PYJWT_VERSION}" "certifi==${CERTIFI_VERSION}" \
-        "pyasn1==${PYASN1_VERSION}" "pillow==${PILLOW_VERSION}" \
+        "pyasn1==${PYASN1_VERSION}" "pillow==${PILLOW_VERSION}" "pillow-heif==${PILLOW_HEIF_VERSION}" \
+        "Django==${DJANGO_VERSION}" \
  && rm -rf "$thirdpart"/jwt "$thirdpart"/pyjwt-*.dist-info "$thirdpart"/certifi "$thirdpart"/certifi-*.dist-info \
            "$thirdpart"/dns "$thirdpart"/dnspython-*.dist-info "$thirdpart"/oauthlib "$thirdpart"/oauthlib-*.dist-info \
            "$thirdpart"/soupsieve "$thirdpart"/soupsieve-*.dist-info \
+           "$thirdpart"/django "$thirdpart"/django-*.dist-info \
  && pip3 install --no-cache-dir --no-deps --target "$thirdpart" \
         "PyJWT==${PYJWT_VERSION}" "certifi==${CERTIFI_VERSION}" "dnspython==${DNSPYTHON_VERSION}" \
-        "oauthlib==${OAUTHLIB_VERSION}" "soupsieve==${SOUPSIEVE_VERSION}"
+        "oauthlib==${OAUTHLIB_VERSION}" "soupsieve==${SOUPSIEVE_VERSION}" "Django==${DJANGO_VERSION}"
 
 COPY --from=notification /opt/seafile/notification-server /opt/seafile/notification-server
 COPY rootfs/ /
