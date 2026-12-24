@@ -54,7 +54,7 @@ ARG OAUTHLIB_VERSION=4.0.1
 # renovate: datasource=pypi depName=pillow
 ARG PILLOW_VERSION=13.0.0
 # renovate: datasource=pypi depName=soupsieve
-ARG SOUPSIEVE_VERSION=4.1.5
+ARG SOUPSIEVE_VERSION=4.1.6
 # renovate: datasource=pypi depName=Django
 ARG DJANGO_VERSION=5.2.20
 # renovate: datasource=pypi depName=pillow-heif
