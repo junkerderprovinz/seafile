@@ -11,7 +11,6 @@
   <a href="https://hub.docker.com/r/junkerderprovinz/seafile"><img src="https://img.shields.io/docker/pulls/junkerderprovinz/seafile?style=for-the-badge&logo=docker&logoColor=white&label=Pulls&color=f7a21b" alt="Docker Pulls" height="36"></a>&nbsp;
   <a href="https://github.com/junkerderprovinz/seafile/pkgs/container/seafile"><img src="https://img.shields.io/badge/Arch-amd64-success?style=for-the-badge&logo=linux&logoColor=white" alt="Arch" height="36"></a>&nbsp;
   <a href="https://www.seafile.com"><img src="https://img.shields.io/badge/Upstream-Seafile%2014-f7a21b?style=for-the-badge&logoColor=white" alt="Seafile 14" height="36"></a>&nbsp;
-  <a href="https://ca.unraid.net/apps/seafile-12dbkbt04usw5h"><img src="https://img.shields.io/badge/Unraid-Template-f15a2c?style=for-the-badge&logo=unraid&logoColor=white" alt="Unraid" height="36"></a>&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue?style=for-the-badge&logo=gnu&logoColor=white" alt="License: AGPL-3.0" height="36"></a>
 </p>
 
