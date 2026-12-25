@@ -86,17 +86,19 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 The libraries and files in these pictures are made up.
 
-<p align="center">
-  <img src=".github/assets/screenshots/seafile-1.png" alt="Seafile's library list in a browser, five libraries in dark mode" width="100%">
-  <br><em>Seafile in any browser on your network, from the container on your server.</em>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/seafile/main/.github/assets/screenshots/seafile-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/seafile/main/.github/assets/screenshots/seafile-1-light.png" alt="The library list of Seafile in dark mode with five own libraries, two shared by other users and one shared with everyone" width="100%"></picture></p>
+
+### Your files, your server
+
+Seafile comes with its database and cache in one container. Your own libraries and the ones others share with you are on one page.
 
 <br>
 
-<p align="center">
-  <img src=".github/assets/screenshots/seafile-2.png" alt="Folders and documents inside the Documents library, with the file tree on the left" width="100%">
-  <br><em>Inside a library: folders, documents and the file tree.</em>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/seafile/main/.github/assets/screenshots/seafile-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/seafile/main/.github/assets/screenshots/seafile-2-light.png" alt="Folders and documents inside the Documents library of Seafile, with the folder tree on the left" width="100%"></picture></p>
+
+### Every library syncs on its own
+
+Pick the libraries you want on each computer or phone. Share links and the history of every file are included.
 
 <br>
 
