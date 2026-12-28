@@ -4,7 +4,7 @@
 # MariaDB, Redis and the notification server in the same container. /shared keeps
 # the stock layout, so existing setups can switch to this image.
 
-FROM seafileltd/notification-server:14.0.12-testing@sha256:8cd411abd2423ecccd32d96f283a924ba475b9cf7d3e6917b4ceac4ee57b5e79 AS notification
+FROM seafileltd/notification-server:14.0.13-testing@sha256:603a22449419d53ea33172ccd905ed89970a872382479198073632e21e8df1aa AS notification
 
 FROM seafileltd/seafile-mc:14.0.12-testing@sha256:3ef29b6743c8fda54725e12cbc5cc003d88c6d16e0bd6c937a708ae0f9c49a32
 
