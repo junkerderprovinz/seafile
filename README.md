@@ -17,7 +17,7 @@
 <br>
 
 <p align="center">
-The official <b>Seafile</b> server, installable on Unraid from a single template. It creates its own
+The official <b>Seafile</b> server in a single container. It creates its own
 secrets on the first start, and it can run MariaDB, Redis and the notification server inside the
 same container when you have none of your own.
 </p>

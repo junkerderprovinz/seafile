@@ -9,7 +9,7 @@ FROM seafileltd/notification-server:14.0.13-testing@sha256:603a22449419d53ea3317
 FROM seafileltd/seafile-mc:14.0.12-testing@sha256:3ef29b6743c8fda54725e12cbc5cc003d88c6d16e0bd6c937a708ae0f9c49a32
 
 LABEL org.opencontainers.image.title="seafile (Unraid)" \
-      org.opencontainers.image.description="Seafile for Unraid in one container: generated secrets, optional built-in MariaDB, Redis and notification server." \
+      org.opencontainers.image.description="The official Seafile server in one container, with generated secrets and optional built-in MariaDB, Redis and notification server" \
       org.opencontainers.image.source="https://github.com/junkerderprovinz/seafile" \
       org.opencontainers.image.licenses="AGPL-3.0-only" \
       org.opencontainers.image.vendor="junkerderprovinz"
